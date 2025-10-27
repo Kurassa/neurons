@@ -38,7 +38,13 @@ public class LinkedNode {
      *         with this node.
      */
     public int sum() {
+        if (this.next == null){
+            return 0;
+        }
+        
+        return sum();
+
         /* Your solution goes here */
-        return 0; // delete this line
+        
     }
 }

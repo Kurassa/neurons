@@ -3,7 +3,7 @@ import java.util.ArrayList;
 /**
  * Implements different recursive functions as practice.
  * 
- * @author Your Name Goes Here
+ * @author Kelvin Urassa
  */
 public class Recursion {
     /**
@@ -14,9 +14,8 @@ public class Recursion {
      * @return The reversed String
      */
     public static String rev(String s) {
-        /* Your solution goes here */
-        return ""; // delete this line
-    }
+    //     if (s == ""){
+    //     return ;}}
 
     /**
      * Recursively removes all the items from an ArrayList of Integers 
@@ -26,9 +25,14 @@ public class Recursion {
      * 
      * @return The sum of all the Integers stored in {@code numbers}
      */
+
     public static int sum (ArrayList<Integer> numbers) {
-        /* Your solution goes here */
-        return 0; // delete this line
+        if (numbers.isEmpty()){
+            return 0; 
+        }
+        int removedValue = numbers.remove(0);
+        return sum(numbers)+ removedValue;
+      
     }
 
     /**
@@ -40,7 +44,17 @@ public class Recursion {
      */
     public static void indentedPrint(ArrayList<Integer> numbers) {
         /* Your solution goes here */
+    
+        int removedValue = numbers.remove(0); 
+        if (removedValue %2 ==0 ){
+        System.out.println("    ");
+        
     }
+        System.err.println(removedValue);
+        
+        
+    }
+    public static string (string 
 
     /**
      * The main method of our program.  It tests all of our functions above.
@@ -64,25 +78,25 @@ public class Recursion {
 
         /* Testing the array list sum function */
 
-        // ArrayList<Integer> numbers = new ArrayList<Integer>();
+         ArrayList<Integer> numbers = new ArrayList<Integer>();
 
-        // numbers.add(1);
-        // numbers.add(2);
-        // numbers.add(3);
-        // numbers.add(4);
+        numbers.add(1);
+        numbers.add(2);
+        numbers.add(3);
+        numbers.add(4);
 
-        // System.out.println("The sum of 1 through 4 is " + sum(numbers));
+        System.out.println("The sum of 1 through 4 is " + sum(numbers));
 
         /* Testing the indented printing (reuses the now empty numbers list) */
 
-        // numbers.add(1);
-        // numbers.add(1);
-        // numbers.add(2);
-        // numbers.add(3);
-        // numbers.add(5);
-        // numbers.add(8);
-        // numbers.add(13);
+        numbers.add(1);
+        numbers.add(1);
+        numbers.add(2);
+        numbers.add(3);
+        numbers.add(5);
+        numbers.add(8);
+        numbers.add(13);
 
-        // indentedPrint(numbers);
+        indentedPrint(numbers);
     }
 }
