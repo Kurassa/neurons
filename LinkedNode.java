@@ -38,11 +38,12 @@ public class LinkedNode {
      *         with this node.
      */
     public int sum() {
-        if (this.next == null){
-            return 0;
+        LinkedNode node = this.next;
+        if (node == null){
+            return this.item;
         }
-        
-        return sum();
+         
+       return this.item + node.sum();
 
         /* Your solution goes here */
         

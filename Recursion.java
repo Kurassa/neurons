@@ -13,9 +13,17 @@ public class Recursion {
      * 
      * @return The reversed String
      */
-    public static String rev(String s) {
-    //     if (s == ""){
-    //     return ;}}
+     public static String rev(String s) {
+        if (s.length()<= 1){
+            return s;
+        }
+        String newOne = s.substring(0,s.length()-1);
+        
+        return s.charAt(s.length()-1)+rev(newOne);
+
+        //return rev(newOne);
+
+     }
 
     /**
      * Recursively removes all the items from an ArrayList of Integers 
@@ -25,7 +33,6 @@ public class Recursion {
      * 
      * @return The sum of all the Integers stored in {@code numbers}
      */
-
     public static int sum (ArrayList<Integer> numbers) {
         if (numbers.isEmpty()){
             return 0; 
@@ -42,19 +49,28 @@ public class Recursion {
      * 
      * @param numbers An ArrayList of Integers to print 
      */
+    public static void helperMethod(ArrayList<Integer> numbers,String prefix){
+        
+        if( numbers.size()==0){
+            return;
+        }
+        
+         
+        int removedNumber = numbers.remove(0);
+        System.err.println(removedNumber);
+        helperMethod(numbers, prefix);
+      
+
+    }
     public static void indentedPrint(ArrayList<Integer> numbers) {
         /* Your solution goes here */
-    
-        int removedValue = numbers.remove(0); 
-        if (removedValue %2 ==0 ){
-        System.out.println("    ");
+         
+       helperMethod(numbers, "     ");
         
-    }
-        System.err.println(removedValue);
+     
         
         
     }
-    public static string (string 
 
     /**
      * The main method of our program.  It tests all of our functions above.
@@ -64,17 +80,17 @@ public class Recursion {
     public static void main(String args[]) {
         /* Testing the rev function */
 
-        // String behold = "Behold the power of recursion!";
-        // System.out.println("The reverse of " + behold + " is " + rev(behold));
+         String behold = "Behold the power of recursion!";
+         System.out.println("The reverse of " + behold + " is " + rev(behold));
 
         /* Testing the linked list sum function */
 
-        // LinkedNode node = new LinkedNode(4);
-        // node = new LinkedNode(3, node);
-        // node = new LinkedNode(2, node);
-        // node = new LinkedNode(1, node);
+         LinkedNode node = new LinkedNode(4);
+         node = new LinkedNode(3, node);
+         node = new LinkedNode(2, node);
+         node = new LinkedNode(1, node);
 
-        // System.out.println("The sum of 1 through 4 is " + node.sum());
+         System.out.println("The sum of 1 through 4 is " + node.sum());
 
         /* Testing the array list sum function */
 
