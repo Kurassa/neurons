@@ -57,13 +57,12 @@ public class Recursion {
         
          
         int removedNumber = numbers.remove(0);
-    
+        
+        System.out.println( prefix + removedNumber);    
         if (removedNumber%2==0){
-           prefix+="   ";
+           prefix+="        ";
         }
-       
-       
-        System.out.println( prefix + removedNumber);
+
         helperMethod(numbers, prefix);
       
 
