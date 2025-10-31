@@ -57,15 +57,21 @@ public class Recursion {
         
          
         int removedNumber = numbers.remove(0);
-        System.err.println(removedNumber);
+    
+        if (removedNumber%2==0){
+           prefix+="   ";
+        }
+       
+       
+        System.out.println( prefix + removedNumber);
         helperMethod(numbers, prefix);
       
 
     }
     public static void indentedPrint(ArrayList<Integer> numbers) {
         /* Your solution goes here */
-         
-       helperMethod(numbers, "     ");
+       // System.out.println("    ");
+        helperMethod(numbers, "");
         
      
         
