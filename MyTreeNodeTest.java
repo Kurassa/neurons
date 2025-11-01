@@ -7,6 +7,9 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 
 public class MyTreeNodeTest {
+
+    public MyTreeNodeTest() {
+    }
     @Test
     void testAddChild() {
         MyTreeNode <Integer> tree = new MyTreeNode<Integer>(3);
