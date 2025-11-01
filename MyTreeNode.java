@@ -38,8 +38,8 @@ public class MyTreeNode<T> {
       return childrenCopy;
     }
    
-    @SuppressWarnings("rawtypes")
-    public MyTreeNode addChild(T item){
+    
+    public MyTreeNode <T> addChild(T item){
         MyTreeNode<T> newTreeNode = new MyTreeNode<T>(item,this);
         this.children.add(newTreeNode );
         return newTreeNode;

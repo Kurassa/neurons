@@ -9,11 +9,15 @@ import org.junit.jupiter.api.Test;
 public class MyTreeNodeTest {
     @Test
     void testAddChild() {
+        MyTreeNode <Integer> tree = new MyTreeNode<Integer>(3);
+        tree.addChild(7);
+        tree.addChild(5);
+        assertEquals(tree.getChildren().size(),2);
 
     }
 
     @Test
-    void testGetChildren() {
+    public void testGetChildren() {
 
 
     }
